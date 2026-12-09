@@ -9,8 +9,8 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "^20.11.30",
-    "cypress": "^13.7.1",
-    "typescript": "^5.4.3"
+    "@types/node": "^24.19.4",
+    "cypress": "^16.5.1",
+    "typescript": "^7.0.2"
   }
 }
